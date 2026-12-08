@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ShipmentConfirmation>
+  <MessageHeader>
+    <MessageId>MSG-20261208-089</MessageId>
+    <Timestamp>2026-12-08T16:45:12Z</Timestamp>
+    <SourceSystem>WMS_NASHVILLE_DC01</SourceSystem>
+    <TargetSystem>ERP_ORDER_MANAGEMENT</TargetSystem>
+  </MessageHeader>
+  <Shipment>
+    <OrderId>ORD-88412</OrderId>
+    <Status>SHIPPED</Status>
+    <Carrier>UPS</Carrier>
+    <ServiceLevel>GROUND</ServiceLevel>
+    <TrackingNumber>1Z999AA10123456784</TrackingNumber>
+    <PackageWeight unit="LBS">2.4</PackageWeight>
+    <ShippedItems>
+      <Item>
+        <LineNumber>1</LineNumber>
+        <SKU>APP-HOODIE-BLK-L</SKU>
+        <QuantityShipped>1</QuantityShipped>
+      </Item>
+      <Item>
+        <LineNumber>2</LineNumber>
+        <SKU>ACC-PIN-SET-04</SKU>
+        <QuantityShipped>2</QuantityShipped>
+      </Item>
+    </ShippedItems>
+  </Shipment>
+</ShipmentConfirmation>
