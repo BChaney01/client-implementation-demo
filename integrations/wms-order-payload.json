@@ -1,0 +1,38 @@
+{
+  "messageHeader": {
+    "messageId": "MSG-20261208-001",
+    "timestamp": "2026-12-08T14:30:00Z",
+    "sourceSystem": "ECOM_STOREFRONT",
+    "targetSystem": "WMS_NASHVILLE_DC01"
+  },
+  "order": {
+    "orderId": "ORD-88412",
+    "orderType": "DTC_STANDARD",
+    "priority": "NORMAL",
+    "shipTo": {
+      "name": "Alex Rivera",
+      "address1": "412 Maple Street",
+      "city": "Nashville",
+      "state": "TN",
+      "postalCode": "37201",
+      "country": "US"
+    },
+    "carrierService": "UPS_GROUND",
+    "lineItems": [
+      {
+        "lineNumber": 1,
+        "sku": "APP-HOODIE-BLK-L",
+        "description": "Graphic Pullover Hoodie - Black - Large",
+        "quantityOrdered": 1,
+        "allocatedBin": "Z02-A14-B03"
+      },
+      {
+        "lineNumber": 2,
+        "sku": "ACC-PIN-SET-04",
+        "description": "Enamel Collector Pin 4-Pack",
+        "quantityOrdered": 2,
+        "allocatedBin": "Z01-C02-B01"
+      }
+    ]
+  }
+}
