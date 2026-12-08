@@ -1,0 +1,7 @@
+employee_id,first_name,last_name,work_email,hub_location,system_role,start_date,status
+EMP-1001,Jordan,Taylor,jordan.taylor@midsouth-demo.com,NASHVILLE_HUB,ADMIN,2026-01-12,ACTIVE
+EMP-1002,Maya,Lin,maya.lin@midsouth-demo.com,NASHVILLE_HUB,SUPERVISOR,2026-01-15,ACTIVE
+EMP-1003,Carlos,Rivera,carlos.rivera@midsouth-demo.com,MEMPHIS_HUB,SUPERVISOR,2026-01-19,ACTIVE
+EMP-1004,Hannah,Brooks,hannah.brooks@midsouth-demo.com,KNOXVILLE_HUB,STAFF,2026-02-02,ACTIVE
+EMP-1005,Devon,Patel,devon.patel@midsouth-demo.com,NASHVILLE_HUB,STAFF,2026-02-09,PENDING
+Use code with caution.
